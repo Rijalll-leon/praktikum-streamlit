@@ -146,7 +146,7 @@ st.sidebar.write(f"Masuk sebagai: **{peran}**")
 if peran == "admin":
     st.download_button(
         "Unduh data terfilter",
-        df_terfilter.to_csv(index=False).encode("utf-8"),
+        hasil.to_csv(index=False).encode("utf-8"),
         file_name="data_terfilter.csv",
         mime="text/csv",
     )
