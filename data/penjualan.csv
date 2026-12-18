@@ -1,0 +1,181 @@
+id_transaksi,tanggal,produk,kategori,wilayah,jumlah,harga_satuan
+T001,2026-01-01,Buku Pemrograman Python,Buku,Surabaya,4,120000
+T002,2026-01-04,Spidol Papan Tulis,Alat Tulis,Makassar,11,12000
+T003,2026-01-04,Headset,Elektronik,Surabaya,2,150000
+T004,2026-01-07,Buku Pemrograman Python,Buku,Jakarta,4,120000
+T005,2026-01-09,Spidol Papan Tulis,Alat Tulis,Bandung,8,12000
+T006,2026-01-09,Flashdisk 32GB,Elektronik,Surabaya,2,65000
+T007,2026-01-12,Pulpen Gel,Alat Tulis,Surabaya,19,4000
+T008,2026-01-16,Flashdisk 32GB,Elektronik,Bandung,8,65000
+T009,2026-01-18,Novel Fiksi,Buku,Jakarta,11,85000
+T010,2026-01-20,Tas Ransel,Perlengkapan,Bandung,2,250000
+T011,2026-01-22,Tas Ransel,Perlengkapan,Surabaya,4,250000
+T012,2026-01-24,Pulpen Gel,Alat Tulis,Medan,9,4000
+T013,2026-01-24,Buku Pemrograman Python,Buku,Medan,4,120000
+T014,2026-01-26,Flashdisk 32GB,Elektronik,Jakarta,1,65000
+T015,2026-01-26,Tas Ransel,Perlengkapan,Medan,5,250000
+T016,2026-01-29,Buku Tulis,Buku,Surabaya,9,5000
+T017,2026-01-30,Spidol Papan Tulis,Alat Tulis,Bandung,4,12000
+T018,2026-01-31,Headset,Elektronik,Jakarta,1,150000
+T019,2026-02-01,Novel Fiksi,Buku,Makassar,4,85000
+T020,2026-02-02,Buku Pemrograman Python,Buku,Jakarta,3,120000
+T021,2026-02-03,Pensil 2B,Alat Tulis,Bandung,18,3000
+T022,2026-02-09,Pensil 2B,Alat Tulis,Surabaya,26,3000
+T023,2026-02-11,Tas Ransel,Perlengkapan,Bandung,3,250000
+T024,2026-02-13,Flashdisk 32GB,Elektronik,Makassar,7,65000
+T025,2026-02-13,Pensil 2B,Alat Tulis,Makassar,23,3000
+T026,2026-02-14,Mouse Wireless,Elektronik,Jakarta,1,95000
+T027,2026-02-15,Map Plastik,Perlengkapan,Surabaya,35,7000
+T028,2026-02-15,Mouse Wireless,Elektronik,Bandung,6,95000
+T029,2026-02-17,Buku Pemrograman Python,Buku,Surabaya,2,120000
+T030,2026-02-19,Headset,Elektronik,Bandung,2,150000
+T031,2026-02-20,Mouse Wireless,Elektronik,Makassar,10,95000
+T032,2026-02-21,Tas Ransel,Perlengkapan,Bandung,5,250000
+T033,2026-02-21,Flashdisk 32GB,Elektronik,Jakarta,2,65000
+T034,2026-02-23,Pensil 2B,Alat Tulis,Jakarta,20,3000
+T035,2026-02-23,Tas Ransel,Perlengkapan,Jakarta,1,250000
+T036,2026-02-24,Flashdisk 32GB,Elektronik,Jakarta,12,65000
+T037,2026-02-25,Buku Tulis,Buku,Makassar,5,5000
+T038,2026-02-26,Spidol Papan Tulis,Alat Tulis,Surabaya,8,12000
+T039,2026-02-26,Pulpen Gel,Alat Tulis,Makassar,15,4000
+T040,2026-03-02,Buku Pemrograman Python,Buku,Surabaya,5,120000
+T041,2026-03-04,Pulpen Gel,Alat Tulis,Bandung,40,4000
+T042,2026-03-06,Spidol Papan Tulis,Alat Tulis,Medan,6,12000
+T043,2026-03-06,Buku Tulis,Buku,Jakarta,26,5000
+T044,2026-03-06,Map Plastik,Perlengkapan,Jakarta,21,7000
+T045,2026-03-09,Tas Ransel,Perlengkapan,Surabaya,5,250000
+T046,2026-03-10,Pensil 2B,Alat Tulis,Makassar,2,3000
+T047,2026-03-10,Flashdisk 32GB,Elektronik,Surabaya,12,65000
+T048,2026-03-10,Pensil 2B,Alat Tulis,Surabaya,18,3000
+T049,2026-03-13,Pensil 2B,Alat Tulis,Jakarta,1,3000
+T050,2026-03-13,Botol Minum,Perlengkapan,Bandung,4,45000
+T051,2026-03-13,Buku Pemrograman Python,Buku,Jakarta,4,120000
+T052,2026-03-14,Buku Pemrograman Python,Buku,Surabaya,1,120000
+T053,2026-03-14,Pensil 2B,Alat Tulis,Medan,36,3000
+T054,2026-03-14,Map Plastik,Perlengkapan,Makassar,30,7000
+T055,2026-03-14,Buku Tulis,Buku,Medan,21,5000
+T056,2026-03-15,Buku Tulis,Buku,Bandung,17,5000
+T057,2026-03-17,Buku Tulis,Buku,Bandung,37,5000
+T058,2026-03-17,Pensil 2B,Alat Tulis,Bandung,30,3000
+T059,2026-03-18,Pulpen Gel,Alat Tulis,Jakarta,5,4000
+T060,2026-03-19,Spidol Papan Tulis,Alat Tulis,Surabaya,7,12000
+T061,2026-03-19,Botol Minum,Perlengkapan,Bandung,9,45000
+T062,2026-03-20,Tas Ransel,Perlengkapan,Surabaya,1,250000
+T063,2026-03-21,Buku Pemrograman Python,Buku,Bandung,1,120000
+T064,2026-03-21,Pulpen Gel,Alat Tulis,Bandung,23,4000
+T065,2026-03-21,Tas Ransel,Perlengkapan,Jakarta,3,250000
+T066,2026-03-23,Novel Fiksi,Buku,Medan,3,85000
+T067,2026-03-23,Botol Minum,Perlengkapan,Makassar,7,45000
+T068,2026-03-23,Mouse Wireless,Elektronik,Jakarta,11,95000
+T069,2026-03-24,Pulpen Gel,Alat Tulis,Surabaya,16,4000
+T070,2026-03-24,Flashdisk 32GB,Elektronik,Jakarta,2,65000
+T071,2026-03-30,Novel Fiksi,Buku,Medan,11,85000
+T072,2026-03-31,Buku Tulis,Buku,Surabaya,16,5000
+T073,2026-04-01,Headset,Elektronik,Medan,3,150000
+T074,2026-04-01,Novel Fiksi,Buku,Bandung,4,85000
+T075,2026-04-02,Spidol Papan Tulis,Alat Tulis,Medan,11,12000
+T076,2026-04-02,Novel Fiksi,Buku,Makassar,4,85000
+T077,2026-04-04,Buku Tulis,Buku,Surabaya,16,5000
+T078,2026-04-04,Flashdisk 32GB,Elektronik,Bandung,9,65000
+T079,2026-04-04,Tas Ransel,Perlengkapan,Bandung,5,250000
+T080,2026-04-05,Tas Ransel,Perlengkapan,Makassar,5,250000
+T081,2026-04-07,Novel Fiksi,Buku,Makassar,11,85000
+T082,2026-04-07,Map Plastik,Perlengkapan,Surabaya,6,7000
+T083,2026-04-10,Spidol Papan Tulis,Alat Tulis,Surabaya,9,12000
+T084,2026-04-10,Map Plastik,Perlengkapan,Jakarta,22,7000
+T085,2026-04-11,Mouse Wireless,Elektronik,Medan,2,95000
+T086,2026-04-11,Map Plastik,Perlengkapan,Surabaya,6,7000
+T087,2026-04-14,Pensil 2B,Alat Tulis,Bandung,4,3000
+T088,2026-04-14,Buku Pemrograman Python,Buku,Surabaya,1,120000
+T089,2026-04-15,Mouse Wireless,Elektronik,Bandung,4,95000
+T090,2026-04-15,Novel Fiksi,Buku,Bandung,4,85000
+T091,2026-04-16,Flashdisk 32GB,Elektronik,Jakarta,8,65000
+T092,2026-04-18,Buku Tulis,Buku,Medan,32,5000
+T093,2026-04-19,Novel Fiksi,Buku,Bandung,12,85000
+T094,2026-04-19,Mouse Wireless,Elektronik,Jakarta,11,95000
+T095,2026-04-20,Buku Tulis,Buku,Jakarta,40,5000
+T096,2026-04-24,Tas Ransel,Perlengkapan,Jakarta,2,250000
+T097,2026-04-24,Botol Minum,Perlengkapan,Bandung,11,45000
+T098,2026-04-25,Buku Tulis,Buku,Jakarta,39,5000
+T099,2026-04-25,Spidol Papan Tulis,Alat Tulis,Bandung,11,12000
+T100,2026-04-26,Map Plastik,Perlengkapan,Surabaya,10,7000
+T101,2026-04-26,Spidol Papan Tulis,Alat Tulis,Surabaya,1,12000
+T102,2026-04-27,Botol Minum,Perlengkapan,Jakarta,6,45000
+T103,2026-04-27,Spidol Papan Tulis,Alat Tulis,Bandung,6,12000
+T104,2026-04-27,Mouse Wireless,Elektronik,Makassar,3,95000
+T105,2026-04-29,Flashdisk 32GB,Elektronik,Jakarta,8,65000
+T106,2026-04-29,Flashdisk 32GB,Elektronik,Bandung,10,65000
+T107,2026-04-30,Buku Tulis,Buku,Bandung,24,5000
+T108,2026-05-02,Pulpen Gel,Alat Tulis,Surabaya,26,4000
+T109,2026-05-02,Pensil 2B,Alat Tulis,Medan,12,3000
+T110,2026-05-03,Flashdisk 32GB,Elektronik,Surabaya,8,65000
+T111,2026-05-03,Tas Ransel,Perlengkapan,Jakarta,2,250000
+T112,2026-05-03,Flashdisk 32GB,Elektronik,Jakarta,5,65000
+T113,2026-05-04,Flashdisk 32GB,Elektronik,Surabaya,1,65000
+T114,2026-05-04,Spidol Papan Tulis,Alat Tulis,Surabaya,4,12000
+T115,2026-05-05,Mouse Wireless,Elektronik,Medan,1,95000
+T116,2026-05-06,Tas Ransel,Perlengkapan,Medan,2,250000
+T117,2026-05-06,Pensil 2B,Alat Tulis,Surabaya,37,3000
+T118,2026-05-07,Buku Pemrograman Python,Buku,Jakarta,2,120000
+T119,2026-05-08,Tas Ransel,Perlengkapan,Surabaya,4,250000
+T120,2026-05-09,Botol Minum,Perlengkapan,Surabaya,1,45000
+T121,2026-05-09,Buku Pemrograman Python,Buku,Bandung,1,120000
+T122,2026-05-10,Map Plastik,Perlengkapan,Medan,25,7000
+T123,2026-05-11,Tas Ransel,Perlengkapan,Jakarta,2,250000
+T124,2026-05-11,Flashdisk 32GB,Elektronik,Jakarta,4,65000
+T125,2026-05-12,Pulpen Gel,Alat Tulis,Makassar,38,4000
+T126,2026-05-12,Headset,Elektronik,Jakarta,4,150000
+T127,2026-05-13,Pulpen Gel,Alat Tulis,Makassar,4,4000
+T128,2026-05-13,Buku Pemrograman Python,Buku,Jakarta,1,120000
+T129,2026-05-13,Tas Ransel,Perlengkapan,Bandung,4,250000
+T130,2026-05-13,Mouse Wireless,Elektronik,Bandung,5,95000
+T131,2026-05-14,Buku Pemrograman Python,Buku,Bandung,4,120000
+T132,2026-05-14,Mouse Wireless,Elektronik,Bandung,10,95000
+T133,2026-05-17,Map Plastik,Perlengkapan,Jakarta,12,7000
+T134,2026-05-18,Pulpen Gel,Alat Tulis,Jakarta,31,4000
+T135,2026-05-18,Botol Minum,Perlengkapan,Surabaya,8,45000
+T136,2026-05-18,Novel Fiksi,Buku,Jakarta,12,85000
+T137,2026-05-21,Tas Ransel,Perlengkapan,Surabaya,2,250000
+T138,2026-05-23,Buku Tulis,Buku,Jakarta,14,5000
+T139,2026-05-23,Flashdisk 32GB,Elektronik,Surabaya,11,65000
+T140,2026-05-25,Mouse Wireless,Elektronik,Jakarta,3,95000
+T141,2026-05-26,Headset,Elektronik,Surabaya,5,150000
+T142,2026-05-27,Map Plastik,Perlengkapan,Bandung,38,7000
+T143,2026-05-28,Novel Fiksi,Buku,Jakarta,3,85000
+T144,2026-05-29,Novel Fiksi,Buku,Surabaya,6,85000
+T145,2026-05-31,Mouse Wireless,Elektronik,Bandung,1,95000
+T146,2026-05-31,Tas Ransel,Perlengkapan,Surabaya,3,250000
+T147,2026-06-01,Map Plastik,Perlengkapan,Medan,8,7000
+T148,2026-06-01,Tas Ransel,Perlengkapan,Medan,2,250000
+T149,2026-06-01,Pensil 2B,Alat Tulis,Makassar,34,3000
+T150,2026-06-02,Tas Ransel,Perlengkapan,Medan,2,250000
+T151,2026-06-04,Pensil 2B,Alat Tulis,Bandung,10,3000
+T152,2026-06-04,Pensil 2B,Alat Tulis,Bandung,8,3000
+T153,2026-06-05,Map Plastik,Perlengkapan,Makassar,4,7000
+T154,2026-06-06,Botol Minum,Perlengkapan,Bandung,1,45000
+T155,2026-06-08,Mouse Wireless,Elektronik,Jakarta,11,95000
+T156,2026-06-10,Pulpen Gel,Alat Tulis,Surabaya,24,4000
+T157,2026-06-11,Spidol Papan Tulis,Alat Tulis,Surabaya,10,12000
+T158,2026-06-13,Botol Minum,Perlengkapan,Medan,10,45000
+T159,2026-06-14,Mouse Wireless,Elektronik,Bandung,7,95000
+T160,2026-06-15,Novel Fiksi,Buku,Jakarta,2,85000
+T161,2026-06-15,Buku Pemrograman Python,Buku,Jakarta,5,120000
+T162,2026-06-15,Flashdisk 32GB,Elektronik,Bandung,11,65000
+T163,2026-06-17,Buku Tulis,Buku,Jakarta,3,5000
+T164,2026-06-17,Novel Fiksi,Buku,Jakarta,5,85000
+T165,2026-06-17,Flashdisk 32GB,Elektronik,Medan,6,65000
+T166,2026-06-19,Spidol Papan Tulis,Alat Tulis,Bandung,5,12000
+T167,2026-06-19,Pensil 2B,Alat Tulis,Jakarta,40,3000
+T168,2026-06-19,Headset,Elektronik,Makassar,3,150000
+T169,2026-06-19,Headset,Elektronik,Surabaya,3,150000
+T170,2026-06-22,Tas Ransel,Perlengkapan,Jakarta,3,250000
+T171,2026-06-23,Buku Pemrograman Python,Buku,Makassar,4,120000
+T172,2026-06-23,Mouse Wireless,Elektronik,Surabaya,12,95000
+T173,2026-06-23,Buku Tulis,Buku,Surabaya,15,5000
+T174,2026-06-25,Buku Pemrograman Python,Buku,Makassar,5,120000
+T175,2026-06-25,Buku Tulis,Buku,Makassar,12,5000
+T176,2026-06-25,Pulpen Gel,Alat Tulis,Medan,30,4000
+T177,2026-06-26,Map Plastik,Perlengkapan,Makassar,7,7000
+T178,2026-06-26,Pensil 2B,Alat Tulis,Jakarta,31,3000
+T179,2026-06-26,Buku Tulis,Buku,Jakarta,22,5000
+T180,2026-06-29,Pulpen Gel,Alat Tulis,Surabaya,29,4000
