@@ -13,7 +13,7 @@ KOLOM_WAJIB = {
     "wilayah", "jumlah", "harga_satuan",
 }
 # Alamat data dihitung dari lokasi berkas ini, bukan dari folder kerja
-BERKAS_BAWAAN = Path(__file__).resolve().parent.parent / "data" / "penjualan.csv"
+BERKAS_BAWAAN = Path(__file__).resolve().parent / "data" / "penjualan.csv"
 
 # 1. Fungsi bantu
 def rahasia(nama, bawaan=None):
