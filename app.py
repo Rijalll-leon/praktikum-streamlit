@@ -114,3 +114,39 @@ st.download_button(
     file_name="penjualan_terfilter.csv",
     mime="text/csv",
 )
+
+import hmac
+import streamlit as st
+
+
+def login() -> bool:
+    if "peran" in st.session_state:
+        return True
+
+    kode = st.text_input("Kode akses", type="password")
+    if not kode:
+        return False
+
+    for peran in ("admin", "tamu"):
+        benar = st.secrets["kode_akses"][peran]
+        if hmac.compare_digest(kode.encode(), benar.encode()):
+            st.session_state["peran"] = peran
+            st.rerun()
+
+    st.error("Kode akses salah.")
+    return False
+
+
+if not login():
+    st.stop()
+
+peran = st.session_state["peran"]
+st.sidebar.write(f"Masuk sebagai: **{peran}**")
+
+if peran == "admin":
+    st.download_button(
+        "Unduh data terfilter",
+        df_terfilter.to_csv(index=False).encode("utf-8"),
+        file_name="data_terfilter.csv",
+        mime="text/csv",
+    )
