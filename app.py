@@ -7,13 +7,13 @@ import streamlit as st
 
 st.set_page_config(page_title="Dasbor Penjualan (Deploy)", layout="wide")
 
-VERSI = "1.0"
+VERSI = "1.1"
 KOLOM_WAJIB = {
     "id_transaksi", "tanggal", "produk", "kategori",
     "wilayah", "jumlah", "harga_satuan",
 }
 # Alamat data dihitung dari lokasi berkas ini, bukan dari folder kerja
-BERKAS_BAWAAN = Path(__file__).resolve().parent / "data" / "penjualan.csv"
+BERKAS_BAWAAN = Path(__file__).resolve().parent.parent / "data" / "penjualan.csv"
 
 # 1. Fungsi bantu
 def rahasia(nama, bawaan=None):
