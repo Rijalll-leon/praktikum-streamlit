@@ -1,7 +1,8 @@
 import pandas as pd
 import streamlit as st
+from pathlib import Path
 
-BERKAS = "../data/penjualan.csv"
+BERKAS = Path(__file__).resolve().parent / "data" / "penjualan.csv"
 
 st.set_page_config(page_title="Perbandingan Omzet Wilayah", layout="wide")
 
@@ -22,7 +23,7 @@ st.title("Perbandingan Omzet Antar Wilayah")
 st.caption("Omzet = jumlah × harga satuan")
 
 try:
-    data = muat_data(BERKAS)
+    data = muat_data(str(BERKAS))
 except FileNotFoundError:
     st.error(f"Berkas {BERKAS} tidak ditemukan.")
     st.stop()
