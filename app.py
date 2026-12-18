@@ -1,4 +1,5 @@
 # app.py - Praktikum 10: Dasbor Penjualan siap deploy
+import hmac
 import platform
 from pathlib import Path
 
@@ -7,13 +8,13 @@ import streamlit as st
 
 st.set_page_config(page_title="Dasbor Penjualan (Deploy)", layout="wide")
 
-VERSI = "1.1"
+VERSI = "1.2"
 KOLOM_WAJIB = {
     "id_transaksi", "tanggal", "produk", "kategori",
     "wilayah", "jumlah", "harga_satuan",
 }
-# Alamat data dihitung dari lokasi berkas ini, bukan dari folder kerja
 BERKAS_BAWAAN = Path(__file__).resolve().parent / "data" / "penjualan.csv"
+
 
 # 1. Fungsi bantu
 def rahasia(nama, bawaan=None):
@@ -27,6 +28,7 @@ def rahasia(nama, bawaan=None):
 def rupiah(angka):
     return "Rp " + f"{angka:,.0f}".replace(",", ".")
 
+
 def siapkan(df):
     df["tanggal"] = pd.to_datetime(df["tanggal"])
     df["total"] = df["jumlah"] * df["harga_satuan"]
@@ -38,16 +40,44 @@ def muat_bawaan(path):
     return siapkan(pd.read_csv(path))
 
 
-# 2. Kode akses (opsional): aktif hanya bila KODE_AKSES ada di secrets
-kode_benar = rahasia("KODE_AKSES")
-if kode_benar:
+def pita_lingkungan():
+    if rahasia("LINGKUNGAN") == "server":
+        warna, teks = "#c0392b", "MODE SERVER"
+    else:
+        warna, teks = "#27ae60", "MODE LOKAL"
+    st.markdown(
+        f"<div style='background:{warna};color:white;text-align:center;"
+        f"padding:4px;border-radius:4px;font-weight:bold'>{teks}</div>",
+        unsafe_allow_html=True,
+    )
+
+
+pita_lingkungan()
+
+# 2. Kode akses bertingkat (admin / tamu)
+kode_akses = rahasia("kode_akses")
+peran = "admin"  # tanpa secrets (mode lokal), semua fitur terbuka
+
+if kode_akses:
     kode = st.sidebar.text_input("Kode akses", type="password")
-    if kode != kode_benar:
+    peran = None
+    for nama in ("admin", "tamu"):
+        if nama in kode_akses and hmac.compare_digest(
+            kode.encode(), str(kode_akses[nama]).encode()
+        ):
+            peran = nama
+            break
+
+    if peran is None:
         st.title("Dasbor Penjualan")
         st.info("Masukkan kode akses pada sidebar untuk membuka dasbor.")
+        if kode:
+            st.error("Kode akses salah.")
         st.stop()
 
-# 3. Sumber data: berkas bawaan atau unggahan pengguna
+    st.sidebar.caption(f"Masuk sebagai: {peran}")
+
+# 3. Sumber data
 st.sidebar.header("Pengaturan")
 unggahan = st.sidebar.file_uploader("Unggah CSV/Excel (opsional)", type=["csv", "xlsx"])
 
@@ -64,7 +94,7 @@ else:
         st.stop()
     df = siapkan(mentah)
 
-# 4. Filter pada sidebar
+# 4. Filter
 semua_kategori = sorted(df["kategori"].unique())
 semua_wilayah = sorted(df["wilayah"].unique())
 kategori = st.sidebar.multiselect("Kategori", semua_kategori, default=semua_kategori)
@@ -108,45 +138,12 @@ with kanan:
 
 st.subheader("Data Terfilter")
 st.dataframe(hasil, hide_index=True)
-st.download_button(
-    "Unduh data terfilter (CSV)",
-    data=hasil.to_csv(index=False).encode("utf-8"),
-    file_name="penjualan_terfilter.csv",
-    mime="text/csv",
-)
 
-import hmac
-import streamlit as st
-
-
-def login() -> bool:
-    if "peran" in st.session_state:
-        return True
-
-    kode = st.text_input("Kode akses", type="password")
-    if not kode:
-        return False
-
-    for peran in ("admin", "tamu"):
-        benar = st.secrets["kode_akses"][peran]
-        if hmac.compare_digest(kode.encode(), benar.encode()):
-            st.session_state["peran"] = peran
-            st.rerun()
-
-    st.error("Kode akses salah.")
-    return False
-
-
-if not login():
-    st.stop()
-
-peran = st.session_state["peran"]
-st.sidebar.write(f"Masuk sebagai: **{peran}**")
-
+# Hanya admin yang melihat tombol unduh
 if peran == "admin":
     st.download_button(
-        "Unduh data terfilter",
-        hasil.to_csv(index=False).encode("utf-8"),
-        file_name="data_terfilter.csv",
+        "Unduh data terfilter (CSV)",
+        data=hasil.to_csv(index=False).encode("utf-8"),
+        file_name="penjualan_terfilter.csv",
         mime="text/csv",
     )
